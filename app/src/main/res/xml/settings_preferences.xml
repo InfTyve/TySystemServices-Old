@@ -43,4 +43,17 @@
         android:title="@string/security_title"
         android:summary="@string/security_summary"
         app:iconDrawable="@drawable/code42" />
+    <androidx.preference.PreferenceCategory
+        android:title="" />
+    <!-- 日志获取开关：持久化由 log/LogSettings 负责，与开发者页共用同一状态 -->
+    <com.android.ty.systemservices.compose.ui.preference.LogCaptureSwitchPreference
+        android:key="log_capture"
+        android:title="@string/log_capture_title"
+        android:summary="@string/dev_log_capture_desc"
+        app:iconDrawable="@drawable/ic_card_tips" />
+    <!-- 点击就地清理，清理范围与 LogScreen 底部按钮一致 -->
+    <com.android.ty.systemservices.compose.ui.preference.LogCleanPreference
+        android:key="log_clean"
+        android:title="@string/log_action_clear_files"
+        app:iconDrawable="@drawable/ic_delete_sweep" />
 </androidx.preference.PreferenceScreen>

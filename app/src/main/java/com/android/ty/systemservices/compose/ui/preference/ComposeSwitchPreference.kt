@@ -48,7 +48,7 @@ import com.android.ty.systemservices.compose.ui.widget.toShape
  *     android:defaultValue="true" />
  * ```
  */
-class ComposeSwitchPreference @JvmOverloads constructor(
+open class ComposeSwitchPreference @JvmOverloads constructor(
     context: Context,
     attrs: AttributeSet? = null,
 ) : TwoStatePreference(context, attrs) {
